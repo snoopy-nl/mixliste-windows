@@ -28,17 +28,6 @@ Neue Versionen findet die App selbst: in den Einstellungen auf „Jetzt aktualis
 **3.0**
 - Spotify-Playlists und Alben importieren: Link einfügen, die App kopiert die Songs in Spotify von selbst
 
-**2.9**
-- SoundCloud-Playlists über ihren Link importieren
-- Spotify-Playlists über ihren Link öffnen
-
-**2.8**
-- Spotify-Songs auf Wunsch auf SoundCloud suchen und dort abspielen, wo es geht
-
-**2.7**
-- Erste öffentliche Beta
-- Updates funktionieren ohne Zugangsschlüssel
-
 ## Gut zu wissen
 
 - **SoundCloud** läuft direkt in der App, ohne Konto. Manche Songs gibt SoundCloud ohne Abo nur als kurze Vorschau frei.
