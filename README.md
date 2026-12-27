@@ -8,7 +8,7 @@ Die Mixliste verwaltet Songs von SoundCloud und Spotify in gemeinsamen Listen, v
 
 ## Herunterladen
 
-**[Mixliste 3.3 Beta herunterladen](https://github.com/snoopy-nl/mixliste-windows/raw/main/versionen/Mixliste-3.3.exe)** (Windows 10 oder 11, 64 Bit)
+**[Mixliste 3.4 Beta herunterladen](https://github.com/snoopy-nl/mixliste-windows/raw/main/versionen/Mixliste-3.4.exe)** (Windows 10 oder 11, 64 Bit)
 
 1. Datei starten. Windows warnt wahrscheinlich, weil die App nicht signiert ist. Mit „Weitere Informationen“ und „Trotzdem ausführen“ geht es weiter.
 2. Die Frage nach der Installation mit „Ja“ beantworten. Administratorrechte sind nicht nötig.
@@ -25,6 +25,9 @@ Neue Versionen findet die App selbst: in den Einstellungen auf „Jetzt aktualis
 - Musik erkennen, die in der Spotify-App läuft, und sie in der Mixliste steuern
 
 ## Was ist neu?
+
+**3.4**
+- Equalizer und Bass-Boost repariert: Sie wirken jetzt wieder bei SoundCloud-Songs
 
 **3.3**
 - Erkennt Musik, die du direkt in der Spotify-App startest, und zeigt den Song an
